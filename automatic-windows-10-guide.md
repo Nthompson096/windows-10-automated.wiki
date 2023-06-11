@@ -8,6 +8,16 @@ However there is a work around to convert BIOS into uefi
 enter your windows environment; hold down ```shift``` and got to start and reset your machine; select troubleshoot and enter commandline
 it will ask you for a password if you had set one, enter it or hit enter if not.
 
+### Already have a ISO (linux)
+
+    mount -o loop <image>.iso /mnt/iso
+
+### Creating a ISO (linux)
+
+    sudo genisoimage -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 2 -udf -joliet -D -N -relaxed-filenames -o win22h2-64-eng-auto.iso /mnt/iso2
+
+/mnt/iso and iso2 can be anything you'd want, just be sure to remember what it is.
+
 ## converting BIOS to UEFI
 These are the commands you need to enter in the command prompt when in troubleshooting mode (command line)
 
