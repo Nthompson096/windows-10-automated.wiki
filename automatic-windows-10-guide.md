@@ -14,7 +14,8 @@ it will ask you for a password if you had set one, enter it or hit enter if not.
 
 ### Creating a ISO (linux)
 
-    sudo genisoimage -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 2 -udf -joliet -D -N -relaxed-filenames -o win22h2-64-eng-auto.iso /mnt/iso2
+MBR:
+    sudo genisoimage -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 2 -udf -joliet -D -N -relaxed-filenames -o <isoname>.iso /mnt/iso2
 
 /mnt/iso and iso2 can be anything you'd want, just be sure to remember what it is.
 
