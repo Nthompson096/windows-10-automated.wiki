@@ -139,7 +139,6 @@ ok so now you'll need to enter the following as an admin in cmd
 
     dism /Get-WimInfo /Wimfile:E:\sources\install.esd
     
-    
     dism /Export-Image /SourceImageFile:X:path\to\install\esd/SourceIndex:1 /DestinationImageFile:X:path\to\destination\.wim /Compress:Max /CheckIntegrity
 
 # LET'S GET STARTED
