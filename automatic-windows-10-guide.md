@@ -14,7 +14,7 @@ it will ask you for a password if you had set one, enter it or hit enter if not.
 
 ### Creating a ISO (linux)
 
-MBR:
+MBR (per chatGPT):
 
     mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf /path/to/windows_files
 
