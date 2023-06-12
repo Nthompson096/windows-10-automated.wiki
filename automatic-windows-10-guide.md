@@ -87,7 +87,11 @@ These are the commands you need to enter in the command prompt when in troublesh
 
     mbr2gpt /validate
 
+<br>
+
     mbr2gpt /validate /allowFullOS
+
+<br>
 
     mbr2gpt /convert
 
@@ -112,7 +116,7 @@ Using DISM (Deployment Image Servicing and Management):
 Open Command Prompt or PowerShell as an administrator.
 Use the following command:
 
-		dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
+	dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
 
 Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract (usually 1 for the first image), and `<target_directory>` with the location where you want to extract the contents.
 After extraction, you can access the extracted files in the specified target directory.
@@ -127,7 +131,7 @@ Using PowerShell commands:
 Open PowerShell as an administrator.
 Use the following command: 
 
-		Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
+	Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
 
 Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract, and `<target_directory>` with the location where you want to extract the contents.
 After extraction, the files will be available in the specified target directory.
@@ -164,9 +168,18 @@ Expand `Microsoft-Windows-International-Core-WinPE__neutral`, select `UserData`,
 
 Expand UserData, select ProductKey, add a generic product key:
 
-    Windows 10 Home Single Language: 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH
-    Windows 10 Home: TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
-    Windows 10 Pro: VK7JG-NPHTM-C97JM-9MPGT-3V66T
+Windows 10 Home Single Language: 
+
+    7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH
+    
+
+Windows 10 Home: 
+
+	TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
+    
+Windows 10 Pro: 
+
+    VK7JG-NPHTM-C97JM-9MPGT-3V66T
     
 [More key's here](https://learn.microsoft.com/en-us/windows-server/get-started/kms-client-activation-keys)
 
@@ -220,16 +233,22 @@ Repeat this to create a `ModifyPartition` setting for each partition you've crea
     PartitionID = 1
     TypeID = DE94BBA4-06D1-4D40-A16A-BFD50179D6AC
     
+<br>
+
     ModifyPartition 2 (EFI):
     Format = FAT32
     Label = System
     Order = 2
     PartitionID = 2
     
+<br>
+
     ModifyPartition 3 (MSR):
     Order = 3
     PartitionID = 3
     
+<br>
+
     ModifyPartition 4 (Windows):
     Format = NTFS
     Label = Windows
