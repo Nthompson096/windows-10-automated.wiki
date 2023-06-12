@@ -14,6 +14,7 @@ Using 7-Zip:
 Install and open 7-Zip.
 Navigate to the location of the WIM file.
 Double-click the WIM file and extract the desired files.
+
 Using PowerShell:
 
 Open PowerShell as an administrator.
