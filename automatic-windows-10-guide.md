@@ -1,4 +1,37 @@
 # TL:DR
+
+### To extract a WIM file (chatGPT)
+
+TL;DR: To extract a Windows Imaging Format (WIM) file, you can use the built-in DISM tool, third-party extraction software like 7-Zip, or PowerShell commands.
+
+Here are a few methods to extract a WIM file:
+
+Using DISM (Deployment Image Servicing and Management):
+
+Open Command Prompt or PowerShell as an administrator.
+Use the following command:
+
+		dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
+
+Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract (usually 1 for the first image), and `<target_directory>` with the location where you want to extract the contents.
+After extraction, you can access the extracted files in the specified target directory.
+Using third-party software (e.g., 7-Zip):
+
+Install and open the 7-Zip software.
+Navigate to the location of the WIM file within 7-Zip.
+Double-click the WIM file to open it.
+Extract the desired files by selecting them and choosing the extraction destination.
+Using PowerShell commands:
+
+Open PowerShell as an administrator.
+Use the following command: 
+
+		Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
+
+Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract, and `<target_directory>` with the location where you want to extract the contents.
+After extraction, the files will be available in the specified target directory.
+Remember to adjust the commands and paths based on your specific file locations and requirements.
+
 ### automated windows 11/10 install
 
 **_Note UEFI appaers to not work with virtualiztion so you'd have to set things up manually._**
