@@ -39,7 +39,7 @@ These are summarized steps, and for detailed instructions, refer to the original
 
 However there is a work around to convert BIOS into uefi
 
-enter your windows environment; hold down ```shift``` and got to start and reset your machine; select troubleshoot and enter commandline
+enter your windows environment; hold down ```shift``` and got to start and reset your machine,  If shift doesn't work force reboot two times; select troubleshoot and enter commandline
 it will ask you for a password if you had set one, enter it or hit enter if not.
 
 ### Already have a ISO (linux)
