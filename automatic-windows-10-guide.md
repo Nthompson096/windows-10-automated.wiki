@@ -1,36 +1,36 @@
-# TL:DR
+# TL;DR
+To extract a Windows Imaging Format (WIM) file, you can use the built-in DISM tool, third-party extraction software like 7-Zip, or PowerShell commands.
 
-### To extract a WIM file (chatGPT)
+Methods for extracting a WIM file:
 
-TL;DR: To extract a Windows Imaging Format (WIM) file, you can use the built-in DISM tool, third-party extraction software like 7-Zip, or PowerShell commands.
-
-Here are a few methods to extract a WIM file:
-
-Using DISM (Deployment Image Servicing and Management):
+Using DISM:
 
 Open Command Prompt or PowerShell as an administrator.
-Use the following command:
+Run the command: 
 
-		dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
+    dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
+Using 7-Zip:
 
-Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract (usually 1 for the first image), and `<target_directory>` with the location where you want to extract the contents.
-After extraction, you can access the extracted files in the specified target directory.
-Using third-party software (e.g., 7-Zip):
-
-Install and open the 7-Zip software.
-Navigate to the location of the WIM file within 7-Zip.
-Double-click the WIM file to open it.
-Extract the desired files by selecting them and choosing the extraction destination.
-Using PowerShell commands:
+Install and open 7-Zip.
+Navigate to the location of the WIM file.
+Double-click the WIM file and extract the desired files.
+Using PowerShell:
 
 Open PowerShell as an administrator.
-Use the following command: 
+Run the command:
 
-		Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
+    Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
 
-Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract, and `<target_directory>` with the location where you want to extract the contents.
-After extraction, the files will be available in the specified target directory.
-Remember to adjust the commands and paths based on your specific file locations and requirements.
+To convert a BIOS installation to UEFI, follow the instructions in the provided [link](https://web.archive.org/web/20221015050220/https://www.maketecheasier.com/convert-legacy-bios-uefi-windows10/). This involves using the mbr2gpt command in the command prompt.
+
+To automate Windows 11/10 installation, you need to:
+
+Install the Windows Assessment and Deployment Kit (ADK) with the Windows Deployment Tools.
+Obtain or create a Windows ISO file.
+Generate an answer file using tools like Windows Answer File Generator.
+Use the generated answer file to configure various settings during the installation process.
+Save the answer file as autounattend.xml and include it in the ISO or on a USB drive.
+These are summarized steps, and for detailed instructions, refer to the original text.
 
 ### automated windows 11/10 install
 
@@ -71,6 +71,38 @@ before we can do that install the ADK and only have windows deployment tools che
 ## Generating an answer file:
 
 [Use this site to generate these files](https://www.windowsafg.com/); you can edit the file with notepad or ADK (What I'd prefer) and edit or add things out/in.
+
+### To extract a WIM file (chatGPT)
+
+TL;DR: To extract a Windows Imaging Format (WIM) file, you can use the built-in DISM tool, third-party extraction software like 7-Zip, or PowerShell commands.
+
+Here are a few methods to extract a WIM file:
+
+Using DISM (Deployment Image Servicing and Management):
+
+Open Command Prompt or PowerShell as an administrator.
+Use the following command:
+
+		dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
+
+Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract (usually 1 for the first image), and `<target_directory>` with the location where you want to extract the contents.
+After extraction, you can access the extracted files in the specified target directory.
+Using third-party software (e.g., 7-Zip):
+
+Install and open the 7-Zip software.
+Navigate to the location of the WIM file within 7-Zip.
+Double-click the WIM file to open it.
+Extract the desired files by selecting them and choosing the extraction destination.
+Using PowerShell commands:
+
+Open PowerShell as an administrator.
+Use the following command: 
+
+		Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
+
+Replace `<path_to_wim_file>` with the location of the WIM file, `<image_index>` with the index number of the image you want to extract, and `<target_directory>` with the location where you want to extract the contents.
+After extraction, the files will be available in the specified target directory.
+Remember to adjust the commands and paths based on your specific file locations and requirements.
 
 ## I got the ISO from the USB creation toolkit:
 
