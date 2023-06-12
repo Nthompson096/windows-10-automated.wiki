@@ -61,9 +61,9 @@ Validating and converting a Windows image:
 
 For more detailed instructions please read the rest of the article.
 
-# automated windows 11/10 install
+# windows 11/10 setup and the likes
 
-**_Note UEFI appaers to not work with virtualiztion so you'd have to set things up manually._**
+**_Note UEFI appaers to not work with virtualization so you'd have to set things up manually._**
 
 However there is a work around to convert BIOS into uefi
 
