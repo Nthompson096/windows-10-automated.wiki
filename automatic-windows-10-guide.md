@@ -1,14 +1,15 @@
 # TL;DR
-To extract a Windows Imaging Format (WIM) file, you can use the built-in DISM tool, third-party extraction software like 7-Zip, or PowerShell commands.
+This wiki provides instructions and commands for various tasks related to Windows installations and operations. Here is a summary of the key points:
 
-Methods for extracting a WIM file:
+**Extracting a WIM file**
 
-Using DISM:
-
+You can extract a Windows Imaging Format (WIM) file using different methods:
+Using the DISM tool:
 Open Command Prompt or PowerShell as an administrator.
 Run the command: 
+	
+	dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
 
-    dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
 Using 7-Zip:
 
 Install and open 7-Zip.
@@ -18,22 +19,49 @@ Double-click the WIM file and extract the desired files.
 Using PowerShell:
 
 Open PowerShell as an administrator.
-Run the command:
+Run the command: 
 
-    Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
+	Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
 
-To convert a BIOS installation to UEFI, follow the instructions in the provided [link](https://web.archive.org/web/20221015050220/https://www.maketecheasier.com/convert-legacy-bios-uefi-windows10/). This involves using the mbr2gpt command in the command prompt.
+**Converting BIOS to UEFI**
+
+To convert a BIOS installation to UEFI, follow the instructions provided in the mentioned link: [Convert Legacy BIOS to UEFI.](https://web.archive.org/web/20221015050220/https://www.maketecheasier.com/convert-legacy-bios-uefi-windows10/)
+The process involves using the mbr2gpt command in the command prompt.
+
+**Automated Windows 11/10 Installation**
 
 To automate Windows 11/10 installation, you need to:
-
 Install the Windows Assessment and Deployment Kit (ADK) with the Windows Deployment Tools.
 Obtain or create a Windows ISO file.
-Generate an answer file using tools like Windows Answer File Generator.
+
+**Generate an answer file using tools like the Windows Answer File Generator.**
+
 Use the generated answer file to configure various settings during the installation process.
 Save the answer file as autounattend.xml and include it in the ISO or on a USB drive.
-These are summarized steps, and for detailed instructions, refer to the original text.
 
-### automated windows 11/10 install
+**Additional Commands**
+
+Various commands are provided for different tasks, including:
+
+Mounting an ISO file in Linux: 
+
+	mount -o loop <image>.iso /mnt/iso
+
+Creating an ISO file in Linux (MBR): 
+
+	mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf /path/to/windows_files
+
+Checking regional settings: 
+
+	dism /online /get-intl
+
+Validating and converting a Windows image: 
+
+	dism /Get-WimInfo /Wimfile:<path_to_wim_file> and dism /Export-Image /SourceImageFile:<source_file> /DestinationImageFile:<destination_file> /Compress:Max /CheckIntegrity
+
+For more detailed instructions please read the rest of the article.
+
+# automated windows 11/10 install
 
 **_Note UEFI appaers to not work with virtualiztion so you'd have to set things up manually._**
 
