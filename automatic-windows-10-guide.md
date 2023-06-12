@@ -105,7 +105,7 @@ before we can do that install the ADK and only have windows deployment tools che
 
 [Use this site to generate these files](https://www.windowsafg.com/); you can edit the file with notepad or ADK (What I'd prefer) and edit or add things out/in.
 
-You may also use the answer file here that I've already [generated](https://raw.githubusercontent.com/Nthompson096/windows-10-automated/main/autounattend.xml), you can edit this with a text editor or the answer file generator provided by Microsoft. 
+You may also use the answer file here that I've already [generated, this is MBR](https://raw.githubusercontent.com/Nthompson096/windows-10-automated/main/autounattend.xml), you can edit this with a text editor or the answer file generator provided by Microsoft. 
 
 ### To extract a WIM file (chatGPT)
 
