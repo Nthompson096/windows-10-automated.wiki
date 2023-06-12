@@ -26,7 +26,7 @@ Run the command:
 **Converting BIOS to UEFI**
 
 To convert a BIOS installation to UEFI, follow the instructions provided in the mentioned link: [Convert Legacy BIOS to UEFI.](https://web.archive.org/web/20221015050220/https://www.maketecheasier.com/convert-legacy-bios-uefi-windows10/)
-The process involves using the mbr2gpt command in the command prompt.
+The process involves using the mbr2gpt command in the command prompt while in windows diagnostics mode.
 
 **Automated Windows 11/10 Installation**
 
