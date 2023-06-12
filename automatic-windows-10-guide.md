@@ -149,7 +149,7 @@ ok so now you'll need to enter the following as an admin in cmd
 
 # LET'S GET STARTED
 
-Component names start with amd64_Microsoft-Windows or x86 for 32 bit
+Component names start with amd64_Microsoft-Windows or x86 for 32 bit [legacy](https://www.windowslatest.com/2020/05/13/microsoft-is-phasing-out-windows-10-32-bit-support-for-oems/#:~:text=With%20an%20increase%20in%20the,for%20their%2032%2Dbit%20machines.)
 
 add region and language settings to answer file, right click component 
 `International-Core-WinPE`, select `Add Setting to Pass 1 windowsPE` and edit the following:
