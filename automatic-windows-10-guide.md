@@ -80,7 +80,7 @@ MBR (per chatGPT):
 
     mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf /path/to/windows_files
 
-/mnt/iso and iso2 can be anything you'd want, just be sure to remember what it is; if this fails you may just have to create the ISO with ADK and use the extracted files with linux. You would still need the wim files and such so it's best to get the ADK.
+Remember if this fails you may just have to create the ISO with ADK and use the extracted files with linux. You would still need the wim files and such so it's best to get the ADK.
 
 ## converting BIOS to UEFI
 These are the commands you need to enter in the command prompt when in troubleshooting mode (command line)
