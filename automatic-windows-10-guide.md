@@ -99,7 +99,7 @@ These are the commands you need to enter in the command prompt when in troublesh
 
 ## Installing ADK
 
-before we can do that install the ADK and only have windows deployment tools checked during the install then proceed with the ADK install also be sure that you've downloaded the windows 10/11 iso, either extract the ISO with the usb creation tool kid (will require some ESD wrangling) or just get the ISO
+before we can do that install the ADK and only have windows deployment tools checked during the install then proceed with the ADK install also be sure that you've downloaded the windows 10/11 iso, either extract the ISO with the usb creation tool kit (will require some ESD wrangling) or just get the ISO
 
 ## Generating an answer file:
 
