@@ -1,37 +1,9 @@
 # TL;DR
 This wiki provides instructions and commands for various tasks related to Windows installations and operations. Here is a summary of the key points:
 
-**Extracting a WIM file**
+## Open the WIM inside the ADK
 
-You can extract a Windows Imaging Format (WIM) file using different methods:
-Using the DISM tool:
-Open Command Prompt or PowerShell as an administrator.
-Run the command: 
-	
-	dism /mount-wim /wimfile:<path_to_wim_file> /index:<image_index> /mountdir:<target_directory>
-
-Using 7-Zip:
-
-Install and open 7-Zip.
-Navigate to the location of the WIM file.
-Double-click the WIM file and extract the desired files.
-
-Using PowerShell:
-
-Open PowerShell as an administrator.
-Run the command: 
-
-	Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
-
-To dismount:
-
-Commandline
-
-    dism /unmount-wim /mountdir:<mount_directory> /commit
-
-powershell
-
-    Dismount-WindowsImage -Path <mount_directory> -Save
+open up a WIM inside the ADK (listed below) that's not inside the ISO (store it inside the desktop), if you have already, download the answer file or create your own; select the windows edition, and associate the WIM with the answer file. It will ask you to create a catalog, click yes.
 
 **Converting BIOS to UEFI**
 
