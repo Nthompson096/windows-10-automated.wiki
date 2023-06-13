@@ -23,6 +23,16 @@ Run the command:
 
 	Mount-WindowsImage -ImagePath <path_to_wim_file> -Index <image_index> -Path <target_directory>
 
+To dismount:
+
+Commandline
+
+    dism /unmount-wim /mountdir:<mount_directory> /commit
+
+powershell
+
+    Dismount-WindowsImage -Path <mount_directory> -Save
+
 **Converting BIOS to UEFI**
 
 To convert a BIOS installation to UEFI, follow the instructions provided in the mentioned link: [Convert Legacy BIOS to UEFI.](https://web.archive.org/web/20221015050220/https://www.maketecheasier.com/convert-legacy-bios-uefi-windows10/)
