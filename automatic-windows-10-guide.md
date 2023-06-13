@@ -113,7 +113,7 @@ before we can do that install the ADK and only have windows deployment tools che
 
 ## Opening up a WIM inside a ADK.
 
-open up a WIM inside the ADK that's not inside the ISO (store it inside the desktop), if you have already, download the answer file or create your own; select the windows edition, and associate the WIM with the answer file. It will aks you to create a catalog, click yes.
+open up a WIM inside the ADK that's not inside the ISO (store it inside the desktop), if you have already, download the answer file or create your own; select the windows edition, and associate the WIM with the answer file. It will ask you to create a catalog, click yes.
 
 ## Generating an answer file:
 
