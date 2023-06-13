@@ -111,6 +111,10 @@ These are the commands you need to enter in the command prompt when in troublesh
 
 before we can do that install the ADK and only have windows deployment tools checked during the install then proceed with the ADK install also be sure that you've downloaded the windows 10/11 iso, either extract the ISO with the usb creation tool kit (will require some ESD wrangling) or just get the ISO
 
+## Opening up a WIM inside a ADK.
+
+open up a WIM inside the ADK that's not inside the ISO (store it inside the desktop), if you have already, download the answer file or create your own; select the windows edition, and associate the WIM with the answer file.
+
 ## Generating an answer file:
 
 [Use this site to generate these files](https://www.windowsafg.com/); you can edit the file with notepad or ADK (What I'd prefer) and edit or add things out/in.
