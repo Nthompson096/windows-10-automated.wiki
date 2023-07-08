@@ -58,8 +58,6 @@ For more detailed instructions please read the rest of the article.
 
 # windows 11/10 setup and the likes
 
-**_Note UEFI appaers to not work with virtualization so you'd have to set things up manually._**
-
 However there is a work around to convert BIOS into uefi
 
 enter your windows environment; hold down ```shift``` and got to start and reset your machine,  If shift doesn't work force reboot two times; select troubleshoot and enter commandline
@@ -81,6 +79,13 @@ You can share this to a drive, or a smb-drive.
 MBR (per chatGPT):
 
     mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf /path/to/windows_files
+
+
+```
+mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf -eltorito-alt-boot -eltorito-platform 0xEF -eltorito-boot efi/microsoft/boot/efisys_noprompt.bin -no-emul-boot /path/to/windows_files
+```
+
+With the UEFI install, you don't have to convert the OS to MBR/BIOS, and everything should install fine. however if you're having issues somehow I'll keep the rest here.
 
 Remember if this fails you may just have to create the ISO with ADK and use the extracted files with linux. You would still need the wim files and such so it's best to get the ADK.
 
