@@ -44,6 +44,8 @@ UEFI:
 mkisofs -o /path/to/new_windows.iso -b boot/etfsboot.com -no-emul-boot -boot-load-size 8 -iso-level 3 -udf -eltorito-alt-boot -eltorito-platform 0xEF -eltorito-boot efi/microsoft/boot/efisys_noprompt.bin -no-emul-boot /path/to/windows_files
 ```
 
+With the UEFI install, you don't have to convert the OS to MBR/BIOS, and everything should install fine. however if you're having issues somehow I'll keep the rest here.
+
 Checking regional settings: 
 
 	dism /online /get-intl
